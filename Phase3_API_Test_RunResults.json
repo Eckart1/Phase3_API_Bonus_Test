@@ -1,0 +1,31 @@
+{
+  "collectionRunId": "51688080-1ebc3aec-5111-4837-9546-0cb5675f8a30",
+  "collectionName": "Phase3_API_Test",
+  "status": "passed",
+  "totalIterations": 1,
+  "timing": {
+    "totalTime": 873,
+    "startedAt": "2026-03-11T07:13:17.909Z"
+  },
+  "stats": {
+    "requests": { "total": 1, "passed": 1, "failed": 0 },
+    "tests": { "total": 4, "passed": 4, "failed": 0, "skipped": 0 }
+  },
+  "iterations": [
+    {
+      "index": 0,
+      "status": "passed",
+      "stats": { "passed": 1, "failed": 0, "totalTime": 873 },
+      "requests": [
+        {
+          "requestId": "51688080-d991ec41-e212-4f5b-80d0-427f15e5d155",
+          "requestName": "Get_Coffee_List_Test",
+          "method": "GET",
+          "status": "passed",
+          "responseCode": 200
+        }
+      ]
+    }
+  ],
+  "failedRequests": []
+}
